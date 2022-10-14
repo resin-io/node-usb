@@ -1,0 +1,202 @@
+- commits:
+    - subject: Replace balenaCI with flowzone
+      hash: efadcff0c6a018b263594f40b11140c2489244f2
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: pipex
+  version: 1.3.15
+  title: ""
+  date: 2022-10-14T14:27:02.544Z
+- version: 1.3.14
+  date: 2021-02-10T13:06:34Z
+  commits:
+    - hash: d81bc282bf9935c8c989cfddee6eb0f8bdec81f5
+      author: Alexis Svinartchouk
+      footers:
+        change-type: patch
+      subject: Update libusb submodule repo
+      body: jviotti/libusb has been deleted, cloned it into balena-io-modules/libusb
+    - hash: ba93cf8073929dc341f04fa350ab4c89aafa0822
+      author: Alexis Svinartchouk
+      footers:
+        change-type: patch
+      subject: Update cc flags to -std=c++14 to fix build for latest v8
+      body: null
+- version: 1.3.13
+- date: 2019-12-04T15:49:07Z
+- commits:
+    - hash: 4b42d22bf427266a98a9256f4e0b611d4eaa5839
+- commits:
+    - author: Alexis Svinartchouk
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - subject: Update nan to ^2.14
+- commits:
+    - body: null
+- commits:
+    - hash: 7dc32353a7326a673c9e11fdc1548ffcde88f04e
+- commits:
+    - author: Alexis Svinartchouk
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - subject: Fix build for electron7
+- commits:
+    - body: null
+- commits:
+    - hash: a3b4f25cb217734ff3948db6b30ff1099fecd41d
+- commits:
+    - author: Alexis Svinartchouk
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - subject: Remove unused aws-sdk dev dependency
+- commits:
+    - body: null
+- version: 1.3.12
+- date: 2019-06-08T09:08:51Z
+- commits:
+    - hash: 74bfa9493b8378a1fc7c72e39ede0b9ea18b85f2
+- commits:
+    - author: Lorenzo Alberto Maria Ambrosi
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - footers:
+        signed-off-by: Lorenzo Alberto Maria Ambrosi <lorenzothunder.ambrosi@gmail.com>
+- commits:
+    - subject: Publish package to npm registry
+- commits:
+    - body: null
+- version: 1.3.11
+- date: 2019-06-07T14:26:39Z
+- commits:
+    - hash: 35dcaca5b28bc75c180d9bd3bf06da93023fc848
+- commits:
+    - author: Lorenzo Alberto Maria Ambrosi
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - footers:
+        signed-off-by: Lorenzo Alberto Maria Ambrosi <lorenzothunder.ambrosi@gmail.com>
+- commits:
+    - subject: Fix address to point to balena-io org.
+- commits:
+    - body: null
+- version: 1.3.10
+- date: 2019-05-22T16:26:54Z
+- commits:
+    - hash: 2e182128fa9fca97265868fe2fbca7cd497283b1
+- commits:
+    - author: Gergely Imreh
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - footers:
+        signed-off-by: Gergely Imreh <gergely@balena.io>
+- commits:
+    - subject: Update code for Node 12 compatibility
+- commits:
+    - body: null
+- version: 1.3.9
+- date: 2019-05-22T15:27:18Z
+- commits:
+    - hash: 6893ae9c88c8374ed50e71c66010103a63ed58d8
+- commits:
+    - author: Gergely Imreh
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - footers:
+        signed-off-by: Gergely Imreh <gergely@balena.io>
+- commits:
+    - subject: Add CODEOWNERS
+- commits:
+    - body: null
+- version: 1.3.8
+- date: 2019-05-22T15:16:44Z
+- commits:
+    - hash: f36d8dbb707593310040e822d708d8d7316f673d
+- commits:
+    - author: Gergely Imreh
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - footers:
+        signed-off-by: Gergely Imreh <gergely@balena.io>
+- commits:
+    - subject: "test: do not run tests when inside containers/CI as it won't work"
+- commits:
+    - body: >-
+        Tests won't work as `libusb` won't be able to initialize when run
+
+        in containers. Check for the presence of the `CI` environment variable
+
+        which is the default to signal that it's running in a CI environment,
+
+        and thus likely in a container.
+
+        * Appveyor: https://www.appveyor.com/docs/environment-variables/
+
+        * CircleCI: https://circleci.com/docs/2.0/env-vars/#built-in-environment-variables
+
+        * GitLab CI: https://docs.gitlab.com/ee/ci/variables/predefined_variables.html#variables-reference
+
+        * Travis CI: https://docs.travis-ci.com/user/environment-variables/#default-environment-variables
+- version: 1.3.7
+- date: 2019-05-22T15:07:37Z
+- commits:
+    - hash: 941742b98e06e7317f347d5d21704391de0cc9b7
+- commits:
+    - author: Gergely Imreh
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - footers:
+        signed-off-by: Gergely Imreh <gergely@balena.io>
+- commits:
+    - subject: "housekeeping: fix package version"
+- commits:
+    - body: null
+- version: 0.0.2
+- date: 2019-05-22T13:12:42Z
+- commits:
+    - hash: a19eb9698eae1273b5f9d99b61bc4f1e480dae42
+- commits:
+    - author: Gergely Imreh
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - footers:
+        signed-off-by: Gergely Imreh <gergely@balena.io>
+- commits:
+    - subject: "package: set it to private, so that that it won't get published by CI"
+- commits:
+    - body: null
+- commits:
+    - hash: 13e0a455fb6ddff3f1cd35fc3e13009cda4ed51f
+- commits:
+    - author: Juan Cruz Viotti
+- commits:
+    - footers:
+        change-type: patch
+- commits:
+    - footers:
+        signed-off-by: Juan Cruz Viotti <juan@balena.io>
+- commits:
+    - subject: "libusb: Use our own fork of libusb"
+- commits:
+    - body: null
