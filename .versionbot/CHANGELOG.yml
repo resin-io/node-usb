@@ -1,4 +1,18 @@
 - commits:
+    - subject: Update libusb to follow upstream instead of our fork
+      hash: f81b3116c40c5625ee2de17ae2b7751500fc6b5d
+      body: >
+        Changes in our libusb fork got merged into [upstream
+        libusb](https://github.com/libusb/libusb/commit/0b381a81bed9051bfac7a4f5a16358182c7e7f9a)
+
+        in v1.0.23 so this updates the submodule to use that upstream version.
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: pipex
+  version: 1.3.16
+  date: 2022-10-14T14:46:44.173Z
+- commits:
     - subject: Replace balenaCI with flowzone
       hash: efadcff0c6a018b263594f40b11140c2489244f2
       body: ""
@@ -36,7 +50,7 @@
 - commits:
     - subject: Update nan to ^2.14
 - commits:
-    - body: null
+    - ? body
 - commits:
     - hash: 7dc32353a7326a673c9e11fdc1548ffcde88f04e
 - commits:
@@ -47,7 +61,7 @@
 - commits:
     - subject: Fix build for electron7
 - commits:
-    - body: null
+    - ? body
 - commits:
     - hash: a3b4f25cb217734ff3948db6b30ff1099fecd41d
 - commits:
@@ -58,7 +72,7 @@
 - commits:
     - subject: Remove unused aws-sdk dev dependency
 - commits:
-    - body: null
+    - ? body
 - version: 1.3.12
 - date: 2019-06-08T09:08:51Z
 - commits:
@@ -74,7 +88,7 @@
 - commits:
     - subject: Publish package to npm registry
 - commits:
-    - body: null
+    - ? body
 - version: 1.3.11
 - date: 2019-06-07T14:26:39Z
 - commits:
@@ -90,7 +104,7 @@
 - commits:
     - subject: Fix address to point to balena-io org.
 - commits:
-    - body: null
+    - ? body
 - version: 1.3.10
 - date: 2019-05-22T16:26:54Z
 - commits:
@@ -106,7 +120,7 @@
 - commits:
     - subject: Update code for Node 12 compatibility
 - commits:
-    - body: null
+    - ? body
 - version: 1.3.9
 - date: 2019-05-22T15:27:18Z
 - commits:
@@ -122,7 +136,7 @@
 - commits:
     - subject: Add CODEOWNERS
 - commits:
-    - body: null
+    - ? body
 - version: 1.3.8
 - date: 2019-05-22T15:16:44Z
 - commits:
@@ -169,7 +183,7 @@
 - commits:
     - subject: "housekeeping: fix package version"
 - commits:
-    - body: null
+    - ? body
 - version: 0.0.2
 - date: 2019-05-22T13:12:42Z
 - commits:
@@ -185,7 +199,7 @@
 - commits:
     - subject: "package: set it to private, so that that it won't get published by CI"
 - commits:
-    - body: null
+    - ? body
 - commits:
     - hash: 13e0a455fb6ddff3f1cd35fc3e13009cda4ed51f
 - commits:
@@ -199,4 +213,4 @@
 - commits:
     - subject: "libusb: Use our own fork of libusb"
 - commits:
-    - body: null
+    - ? body
